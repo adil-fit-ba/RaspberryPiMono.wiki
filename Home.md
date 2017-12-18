@@ -5,7 +5,7 @@
 4. Kontrolna elektronika za izvršnu stranu
 5. Sensor Data Acquisition
  
-**Korištene tehnologija i alata: **
+**Korištene tehnologija i alata:**
 Visual Studio, C++, C# Dotnet Framework Core, C# Mono, ASP.NET Web API, Android Studio, Windows IoT, Arduino, Raspbian Arm-Linux
 
 **Korištenje hardware i elektronskih komponenti:**
